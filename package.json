@@ -1,14 +1,13 @@
 {
-  "name": "reactjs-ai-logistics",
+  "name": "stove_flame_detector",
   "version": "0.0.0",
   "private": true,
-  "description": "React AI reverse Logistics",
+  "description": "Stove-flame-detector",
   "keywords": [
-    "logistics",
-    "AI"
+    "flame"
   ],
   "license": "ISC",
-  "author": "Snigdha V",
+  "author": "Kshirja V",
   "main": "server.js",
   "scripts": {
     "dev": "vite",
