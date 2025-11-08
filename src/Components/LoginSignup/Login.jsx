@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
 import './LoginSignup.css';
-
-// ICONS
 import { MdEmail } from "react-icons/md";
 import { RiLockPasswordFill } from "react-icons/ri";
 
@@ -25,8 +23,7 @@ export default function Login() {
       const data = await response.json();
 
       if (response.ok) {
-        // alert('Login successful!');
-        navigate('/dashboard'); // ✅ Redirect to MainDashboard
+        navigate('/dashboard');
       } else {
         alert(data.message);
       }
